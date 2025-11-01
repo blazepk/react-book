@@ -1,0 +1,9 @@
+{
+  "paths": [
+    "https://docs.react.dev/learn",
+    "https://docs.react.dev/reference/react",
+    "https://docs.react.dev/reference/react-dom",
+    "https://playwright.dev/docs/intro",
+    "https://playwright.dev/docs/writing-tests"
+  ]
+}
